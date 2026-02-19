@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto Multidisciplinar em Logística</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: auto; }
+h1, h2 { color: #2c3e50; }
+button { margin: 5px; padding: 8px 12px; cursor: pointer; }
+.semana { display: none; }
+textarea { width: 100%; height: 120px; margin-top: 5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Projeto Multidisciplinar em Logística</h1>
+
+<!-- Menu de semanas -->
+<h2>Escolha a Semana</h2>
+<button onclick="showWeek(1)">Semana 1</button>
+<button onclick="showWeek(2)">Semana 2</button>
+<button onclick="showWeek(3)">Semana 3</button>
+<button onclick="showWeek(4)">Semana 4</button>
+<button onclick="showWeek(5)">Semana 5</button>
+<button onclick="showWeek(6)">Semana 6</button>
+<button onclick="showWeek(7)">Semana 7</button>
+
+<!-- Semana 1 -->
+<div id="week1" class="semana">
+<h2>Semana 1</h2>
+
+<h3>Atividade 1</h3>
+<p>Ideias para o Projeto</p>
+<textarea readonly>O projeto pode focar na integração entre logística e sustentabilidade (Logística Reversa), no uso de tecnologias como WMS/IoT para controle de estoque ou na automação de armazéns para reduzir custos e atrasos operacionais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Em qual fase é desenvolvido o Termo de Abertura do Projeto (TAP)?</p>
+<textarea readonly>Iniciação.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é a atividade principal na fase de Monitoramento e Controle?</p>
+<textarea readonly>Controlar o escopo, o cronograma e os custos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é a melhor definição de um projeto, segundo o PMBOK?</p>
+<textarea readonly>Esforço temporário para criar algo único.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(1)">Voltar</button>
+<button onclick="nextWeek(1)">Próxima semana</button>
+</div>
+
+<!-- Semana 2 -->
+<div id="week2" class="semana">
+<h2>Semana 2</h2>
+
+<h3>Atividade 1</h3>
+<p>Matriz CSD</p>
+<textarea readonly>A Matriz CSD organiza o que sabemos (Certezas), o que supomos (Suposições) e o que ainda precisamos descobrir (Dúvidas). Isso ajuda a validar hipóteses e reduzir incertezas no início do projeto.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o principal objetivo da fase de Empatia?</p>
+<textarea readonly>Compreender as necessidades e os sentimentos dos usuários.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual destas questões NÃO faz parte do mapa de empatia?</p>
+<textarea readonly>O que o usuário não ouve?</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é a função principal das dúvidas na Matriz CSD?</p>
+<textarea readonly>Identificar e explorar incertezas que precisam ser resolvidas.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(2)">Voltar</button>
+<button onclick="nextWeek(2)">Próxima semana</button>
+</div>
+
+<!-- Semana 3 -->
+<div id="week3" class="semana">
+<h2>Semana 3</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual componente identifica os principais envolvidos?</p>
+<textarea readonly>Partes interessadas (Stakeholders).</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é a importância de uma justificativa clara?</p>
+<textarea readonly>Para explicar a necessidade e o impacto do projeto.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Método SMART</p>
+<textarea readonly>O objetivo do projeto deve ser SMART: Específico, Mensurável, Atingível, Relevante e Temporal. Por exemplo: "Reduzir o tempo de picking em 15% até dezembro de 2026".</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual exemplo segue o método SMART?</p>
+<textarea readonly>Reduzir custos operacionais em 10% nos próximos seis meses.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(3)">Voltar</button>
+<button onclick="nextWeek(3)">Próxima semana</button>
+</div>
+
+<!-- Semana 4 -->
+<div id="week4" class="semana">
+<h2>Semana 4</h2>
+
+<h3>Atividade 1</h3>
+<p>Mapeamento de Stakeholders</p>
+<textarea readonly>Stakeholders devem ser mapeados conforme sua influência e interesse. Estratégias de gestão devem ser criadas para manter todos informados e engajados conforme seu nível de impacto no sucesso do projeto.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual o objetivo da descrição do produto no escopo?</p>
+<textarea readonly>Detalhar o que será entregue e suas funcionalidades principais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual a função da matriz de stakeholders?</p>
+<textarea readonly>Organizar stakeholders com base em sua influência e interesse.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Estratégia para stakeholders com baixa influência e baixo interesse?</p>
+<textarea readonly>Monitorar e manter relações profissionais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(4)">Voltar</button>
+<button onclick="nextWeek(4)">Próxima semana</button>
+</div>
+
+<!-- Semana 5 -->
+<div id="week5" class="semana">
+<h2>Semana 5</h2>
+
+<h3>Atividade 1</h3>
+<p>Ana usou questionário para dados numéricos. Que tipo de coleta é?</p>
+<textarea readonly>Quantitativa.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Requisito que pode ser deixado para o futuro? (MoSCoW)</p>
+<textarea readonly>Poderia ter (Could have).</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Matriz MoSCoW</p>
+<textarea readonly>A matriz prioriza o que o projeto DEVE ter (essencial), DEVERIA ter (importante), PODERIA ter (desejável) e o que NÃO TERÁ (fora do escopo imediato), ajudando a gerenciar o tempo e recursos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual opção de coleta entende as prioridades dos stakeholders?</p>
+<textarea readonly>Entrevista.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(5)">Voltar</button>
+<button onclick="nextWeek(5)">Próxima semana</button>
+</div>
+
+<!-- Semana 6 -->
+<div id="week6" class="semana">
+<h2>Semana 6</h2>
+
+<h3>Atividade 1</h3>
+<p>Plano de Ação para Riscos</p>
+<textarea readonly>Todo risco deve ter uma estratégia de mitigação, um responsável definido e um prazo. Isso garante que a equipe saiba como agir caso imprevistos financeiros ou operacionais ocorram.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é a definição de risco segundo o PMBOK?</p>
+<textarea readonly>Evento ou condição incerta que pode afetar o projeto.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>O que é uma matriz SWOT?</p>
+<textarea readonly>Análise de forças, fraquezas, oportunidades e ameaças.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é um exemplo de risco relacionado a orçamento?</p>
+<textarea readonly>Custos inesperados.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(6)">Voltar</button>
+<button onclick="nextWeek(6)">Próxima semana</button>
+</div>
+
+<!-- Semana 7 -->
+<div id="week7" class="semana">
+<h2>Semana 7</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual é a importância de sequenciar as atividades?</p>
+<textarea readonly>Determinar a ordem correta das tarefas e identificar dependências.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o objetivo principal de se criar um cronograma?</p>
+<textarea readonly>Organizar e planejar as atividades.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual destes NÃO é um elemento principal do cronograma?</p>
+<textarea readonly>Avaliação dos riscos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Cronograma e Gráfico de Gantt</p>
+<textarea readonly>O gráfico de Gantt é a representação visual do cronograma, mostrando datas de início e fim, responsáveis e o custo estimado de cada tarefa, permitindo o controle total do avanço do projeto.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(7)">Voltar</button>
+</div>
+
+<script>
+let currentWeek = 1;
+function showWeek(n) {
+  document.querySelectorAll('.semana').forEach(w => w.style.display='none');
+  document.getElementById('week'+n).style.display='block';
+  currentWeek = n;
+}
+function nextWeek(n) { if(n<7) showWeek(n+1); }
+function prevWeek(n) { if(n>1) showWeek(n-1); }
+function copyText(btn) {
+  const textarea = btn.previousElementSibling;
+  textarea.select();
+  textarea.setSelectionRange(0, 99999);
+  document.execCommand('copy');
+  alert("Copiado!");
+}
+showWeek(1);
+</script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automação Logística</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: auto; }
+h1, h2 { color: #2c3e50; }
+button { margin: 5px; padding: 8px 12px; cursor: pointer; }
+.semana { display: none; }
+textarea { width: 100%; height: 120px; margin-top: 5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Automação Logística</h1>
+
+<!-- Menu de semanas -->
+<h2>Escolha a Semana</h2>
+<button onclick="showWeek(1)">Semana 1</button>
+<button onclick="showWeek(2)">Semana 2</button>
+<button onclick="showWeek(3)">Semana 3</button>
+<button onclick="showWeek(4)">Semana 4</button>
+<button onclick="showWeek(5)">Semana 5</button>
+<button onclick="showWeek(6)">Semana 6</button>
+<button onclick="showWeek(7)">Semana 7</button>
+
+<!-- Semana 1 -->
+<div id="week1" class="semana">
+<h2>Semana 1</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual dos dispositivos é utilizado na identificação de materiais?</p>
+<textarea readonly>Leitor de código de barras.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Quais são as principais funções da logística na cadeia de suprimentos?</p>
+<textarea readonly>Transportes e armazenagem.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual atividade é fundamental para otimizar fluxos e reduzir gargalos?</p>
+<textarea readonly>Planejamento.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Painel Agronegócio</p>
+<textarea readonly>A logística no agro é estratégica e integra desde a fazenda até o consumidor. Os desafios incluem a necessidade de tecnologias integradas para captura de dados, infraestrutura robusta de transporte e a capacitação de pessoas para operar sistemas complexos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(1)">Voltar</button>
+<button onclick="nextWeek(1)">Próxima semana</button>
+</div>
+
+<!-- Semana 2 -->
+<div id="week2" class="semana">
+<h2>Semana 2</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual é a principal característica da Indústria 4.0?</p>
+<textarea readonly>Integração de tecnologias digitais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Tecnologias da Logística 4.0</p>
+<textarea readonly>As tecnologias da Logística 4.0 permitem otimizar operações usando sistemas WMS/TMS, IoT, sensores e inteligência artificial para monitorar dados em tempo real, reduzir erros humanos e melhorar a tomada de decisão estratégica.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Quais tecnologias são essenciais da Logística 4.0?</p>
+<textarea readonly>Inteligência Artificial e Análise de Dados.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Como a Logística 4.0 promove a sustentabilidade?</p>
+<textarea readonly>Maior eficiência energética, redução da emissão de poluentes e otimização do transporte.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(2)">Voltar</button>
+<button onclick="nextWeek(2)">Próxima semana</button>
+</div>
+
+<!-- Semana 3 -->
+<div id="week3" class="semana">
+<h2>Semana 3</h2>
+
+<h3>Atividade 1</h3>
+<p>Módulo de Recebimento do WMS</p>
+<textarea readonly>O módulo deve gerenciar dados do fornecedor, NCM, quantidade e condições das mercadorias. Enquanto no varejo o foco é a rapidez no abastecimento, em combustíveis a prioridade absoluta é a segurança e conformidade normativa.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o tipo de armazém utilizado para a armazenagem de grãos?</p>
+<textarea readonly>Silo.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual a informação-chave usada pelo módulo de separação (picking)?</p>
+<textarea readonly>Pedido do cliente.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é a principal função do sistema WMS na etapa de expedição?</p>
+<textarea readonly>Gerar documentação.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(3)">Voltar</button>
+<button onclick="nextWeek(3)">Próxima semana</button>
+</div>
+
+<!-- Semana 4 -->
+<div id="week4" class="semana">
+<h2>Semana 4</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual é a função do código de barras na etapa de recebimento?</p>
+<textarea readonly>Identificação.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Tecnologias em um AGV</p>
+<textarea readonly>Veículos Guiados Automaticamente utilizam sensores LiDAR, câmeras, sistemas de navegação e inteligência artificial para se movimentarem de forma autônoma, detectando obstáculos e integrando-se ao WMS sem intervenção humana direta.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é a ferramenta de identificação mais utilizada no recebimento?</p>
+<textarea readonly>Código de barras.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(4)">Voltar</button>
+<button onclick="nextWeek(4)">Próxima semana</button>
+</div>
+
+<!-- Semana 5 -->
+<div id="week5" class="semana">
+<h2>Semana 5</h2>
+
+<h3>Atividade 1</h3>
+<p>Robótica e AMRs</p>
+<textarea readonly>A implementação de robôs móveis autônomos (AMR) no e-commerce agiliza o transporte interno e o picking. Isso permite que colaboradores foquem em tarefas estratégicas, reduz o tempo de ciclo dos pedidos e aumenta drasticamente a produtividade do armazém.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é uma das principais vantagens dos robôs móveis autônomos (AMR)?</p>
+<textarea readonly>Redução no tempo de inatividade.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é um benefício direto da robótica no armazenamento?</p>
+<textarea readonly>Uso otimizado do espaço e maior capacidade de estoque.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual indicador é mais impactado pela automação robótica?</p>
+<textarea readonly>Tempo de ciclo de pedidos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(5)">Voltar</button>
+<button onclick="nextWeek(5)">Próxima semana</button>
+</div>
+
+<!-- Semana 6 -->
+<div id="week6" class="semana">
+<h2>Semana 6</h2>
+
+<h3>Atividade 1</h3>
+<p>Drones no controle de inventário</p>
+<textarea readonly>Drones permitem realizar contagens de estoque rápidas e precisas, acessando prateleiras altas e locais de difícil alcance. Eles reduzem erros humanos e eliminam a necessidade de paralisar operações para inventários manuais demorados.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é uma das principais vantagens da utilização de drones?</p>
+<textarea readonly>Maior precisão no controle de inventário.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é uma das principais vantagens da implementação da IoT?</p>
+<textarea readonly>Monitoramento em tempo real de operações e inventário.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é o benefício da implantação dos óculos de Realidade Virtual/Aumentada?</p>
+<textarea readonly>Redução no tempo de picking.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(6)">Voltar</button>
+<button onclick="nextWeek(6)">Próxima semana</button>
+</div>
+
+<!-- Semana 7 -->
+<div id="week7" class="semana">
+<h2>Semana 7</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual é um dos maiores benefícios de usar o TMS?</p>
+<textarea readonly>Otimização das rotas e redução de custos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Roteirização Automatizada</p>
+<textarea readonly>A roteirização automatizada calcula os trajetos mais eficientes baseando-se em trânsito, distância e capacidade de carga. Isso gera economia direta de combustível, reduz o desgaste da frota e aumenta a pontualidade das entregas.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é um dos principais benefícios da roteirização automatizada?</p>
+<textarea readonly>Redução do tempo de entrega e custos operacionais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual resultado é esperado após implementar TMS e roteirização?</p>
+<textarea readonly>Redução nos custos de combustível e tempo de viagem.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(7)">Voltar</button>
+</div>
+
+<script>
+let currentWeek = 1;
+function showWeek(n) {
+  document.querySelectorAll('.semana').forEach(w => w.style.display='none');
+  document.getElementById('week'+n).style.display='block';
+  currentWeek = n;
+}
+function nextWeek(n) { if(n<7) showWeek(n+1); }
+function prevWeek(n) { if(n>1) showWeek(n-1); }
+function copyText(btn) {
+  const textarea = btn.previousElementSibling;
+  textarea.select();
+  textarea.setSelectionRange(0, 99999);
+  document.execCommand('copy');
+  alert("Copiado!");
+}
+showWeek(1);
+</script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logística Reversa, Qualidade e Meio Ambiente</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: auto; }
+h1, h2 { color: #2c3e50; }
+button { margin: 5px; padding: 8px 12px; cursor: pointer; }
+.semana { display: none; }
+textarea { width: 100%; height: 120px; margin-top: 5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Logística Reversa, Qualidade e Meio Ambiente</h1>
+
+<!-- Menu de semanas -->
+<h2>Escolha a Semana</h2>
+<button onclick="showWeek(1)">Semana 1</button>
+<button onclick="showWeek(2)">Semana 2</button>
+<button onclick="showWeek(3)">Semana 3</button>
+<button onclick="showWeek(4)">Semana 4</button>
+<button onclick="showWeek(5)">Semana 5</button>
+<button onclick="showWeek(6)">Semana 6</button>
+<button onclick="showWeek(7)">Semana 7</button>
+
+<!-- Semanas -->
+<div id="week1" class="semana">
+<h2>Semana 1</h2>
+<h3>Atividade 1</h3>
+<p>Análise e aplicações das normas ISO 9001, 14001 e 28000</p>
+<textarea readonly>As normas ISO são fundamentais para melhorar a gestão empresarial. A ISO 9001 garante a padronização e qualidade dos processos; a ISO 14001 foca na responsabilidade ambiental e redução de resíduos; e a ISO 28000 garante a segurança contra roubos e riscos na cadeia logística. A aplicação conjunta dessas normas fortalece a competitividade no mercado internacional.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>O que uma instrução de trabalho, seguindo as normas ISO, precisa explicar?</p>
+<textarea readonly>O passo a passo para fazer a tarefa corretamente.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Durante uma auditoria de qualidade, o auditor verifica se:</p>
+<textarea readonly>As tarefas seguem o passo a passo da Instrução de Trabalho.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Por que as instruções de trabalho são importantes na Logística?</p>
+<textarea readonly>Elas garantem que tudo seja feito corretamente e com qualidade.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(1)">Voltar</button>
+<button onclick="nextWeek(1)">Próxima semana</button>
+</div>
+
+<div id="week2" class="semana">
+<h2>Semana 2</h2>
+<h3>Atividade 1</h3>
+<p>Mapeamento do ciclo de vida do produto (Pneu)</p>
+<textarea readonly>O ciclo de vida do pneu envolve a extração de borracha e petróleo, a produção fabril com alto consumo de energia, a distribuição logística, o uso pelo cliente e, finalmente, a logística reversa. A logística atua otimizando rotas para reduzir emissões e garantindo que pneus usados virem matéria-prima para asfalto ou energia, cumprindo a ISO 14001.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>O que é a Avaliação do Ciclo de Vida (ACV) de um produto?</p>
+<textarea readonly>Uma ferramenta para medir os impactos ambientais de um produto ao longo de seu ciclo de vida.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual das seguintes etapas envolve a transformação de matérias-primas em produtos?</p>
+<textarea readonly>Produção.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Por que é importante seguir uma Instrução de Trabalho na área de Logística para reduzir o impacto ambiental?</p>
+<textarea readonly>Para minimizar falhas operacionais e reduzir impactos ambientais nos processos logísticos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(2)">Voltar</button>
+<button onclick="nextWeek(2)">Próxima semana</button>
+</div>
+
+<div id="week3" class="semana">
+<h2>Semana 3</h2>
+<h3>Atividade 1</h3>
+<p>Classificando os Resíduos na Empresa</p>
+<textarea readonly>As garrafas PET são classificadas como Resíduo, pois podem ser reaproveitadas e recicladas, retornando para a cadeia produtiva como fibras têxteis ou novas embalagens. Quando corretamente separadas, deixam de ser lixo e passam a ser matéria-prima, contribuindo para a sustentabilidade.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é a principal diferença entre lixo e resíduo?</p>
+<textarea readonly>Lixo é sem valor; resíduo pode ser reaproveitado.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Como os resíduos podem ser classificados com base na sua origem?</p>
+<textarea readonly>Resíduos industriais, hospitalares e domésticos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é um exemplo de produção consciente?</p>
+<textarea readonly>Produção que reduz desperdícios e usa recursos éticos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(3)">Voltar</button>
+<button onclick="nextWeek(3)">Próxima semana</button>
+</div>
+
+<div id="week4" class="semana">
+<h2>Semana 4</h2>
+<h3>Atividade 1</h3>
+<p>Qual é o principal objetivo da Política da Qualidade conforme a ISO 9001:2015?</p>
+<textarea readonly>Elevar a satisfação do cliente com processos contínuos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Na fase de recebimento, qual procedimento atende aos requisitos da ISO 9001:2015?</p>
+<textarea readonly>Verificar a conformidade das mercadorias com os requisitos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Durante a distribuição, qual prática está alinhada com a Política da Qualidade?</p>
+<textarea readonly>Garantir o uso da embalagem correta e as entregas no prazo.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Implementação de ESG com foco no cliente</p>
+<textarea readonly>ESG (Ambiental, Social e Governança) ajuda a organização a atuar de forma ética. Na logística, aplica-se reduzindo desperdícios (Ambiental), garantindo segurança aos funcionários (Social) e seguindo checklists rigorosos (Governança). Isso gera confiança e fidelização do cliente final.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(4)">Voltar</button>
+<button onclick="nextWeek(4)">Próxima semana</button>
+</div>
+
+<div id="week5" class="semana">
+<h2>Semana 5</h2>
+<h3>Atividade 1</h3>
+<p>O que fazer com o aço?</p>
+<textarea readonly>O aço é 100% reciclável e pode ser fundido infinitamente sem perder qualidade. No transporte de recicláveis, é vital que o material esteja livre de contaminantes e acondicionado com segurança em caçambas adequadas para evitar acidentes e garantir a eficiência da economia circular.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>O que caracteriza a economia linear?</p>
+<textarea readonly>O ciclo de extrair → produzir → consumir → descartar.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é o principal objetivo da economia circular?</p>
+<textarea readonly>Prolongar a vida dos produtos e fechar o ciclo produtivo.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é um dos cuidados essenciais no transporte de materiais recicláveis?</p>
+<textarea readonly>Assegurar materiais separados para evitar contaminação.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(5)">Voltar</button>
+<button onclick="nextWeek(5)">Próxima semana</button>
+</div>
+
+<div id="week6" class="semana">
+<h2>Semana 6</h2>
+<h3>Atividade 1</h3>
+<p>Guia prático para pequenas empresas</p>
+<textarea readonly>Para melhorar a logística reversa, o "Mercadinho Bom Preço" pode implementar a devolução de embalagens (PET e latas) em troca de descontos, fazer parcerias com cooperativas de reciclagem e incentivar o uso de ecobags. Isso reduz custos de descarte e melhora a imagem sustentável da marca.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o principal impacto ambiental das embalagens não retornáveis?</p>
+<textarea readonly>Poluem solo, águas e sobrecarregam aterros com resíduos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é um dos maiores desafios no uso de embalagens retornáveis?</p>
+<textarea readonly>O rastreamento das embalagens no transporte.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é o principal desafio associado às embalagens de agrotóxicos?</p>
+<textarea readonly>Mau descarte, risco de contaminação do solo e para a saúde.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(6)">Voltar</button>
+<button onclick="nextWeek(6)">Próxima semana</button>
+</div>
+
+<div id="week7" class="semana">
+<h2>Semana 7</h2>
+<h3>Atividade 1</h3>
+<p>O que é o sistema de logística reversa mencionado no Decreto 10.240/2020?</p>
+<textarea readonly>Regulamentador do fluxo reverso de eletroeletrônicos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o principal motivo da destinação correta de resíduos eletrônicos?</p>
+<textarea readonly>Prevenir contaminação ambiental por substâncias tóxicas.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>A logística reversa é fundamental para o setor de eletroeletrônicos visto que:</p>
+<textarea readonly>Orienta ações compartilhadas na logística reversa.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Guia de gestão de resíduos eletroeletrônicos</p>
+<textarea readonly>Eletroeletrônicos possuem metais pesados como chumbo e mercúrio. O descarte correto deve ser feito em ecopontos ou via programas de logística reversa dos fabricantes. Nunca descarte no lixo comum para evitar a poluição de lençóis freáticos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(7)">Voltar</button>
+<button onclick="nextWeek(7)">Próxima semana</button>
+</div>
+
+<script>
+let currentWeek = 1;
+function showWeek(n) {
+  document.querySelectorAll('.semana').forEach(w => w.style.display='none');
+  document.getElementById('week'+n).style.display='block';
+  currentWeek = n;
+}
+function nextWeek(n) { if(n<7) showWeek(n+1); }
+function prevWeek(n) { if(n>1) showWeek(n-1); }
+function copyText(btn) {
+  const textarea = btn.previousElementSibling;
+  textarea.select();
+  textarea.setSelectionRange(0, 99999);
+  document.execCommand('copy');
+  alert("Copiado!");
+}
+// Inicializa com semana 1 visível
+showWeek(1);
+</script>
+</body>
+</html>

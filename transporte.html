@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transporte e Distribuição</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: auto; }
+h1, h2 { color: #2c3e50; }
+button { margin: 5px; padding: 8px 12px; cursor: pointer; }
+.semana { display: none; }
+textarea { width: 100%; height: 120px; margin-top: 5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Transporte e Distribuição</h1>
+
+<!-- Menu de semanas -->
+<h2>Escolha a Semana</h2>
+<button onclick="showWeek(1)">Semana 1</button>
+<button onclick="showWeek(2)">Semana 2</button>
+<button onclick="showWeek(3)">Semana 3</button>
+<button onclick="showWeek(4)">Semana 4</button>
+<button onclick="showWeek(5)">Semana 5</button>
+<button onclick="showWeek(6)">Semana 6</button>
+<button onclick="showWeek(7)">Semana 7</button>
+
+<!-- Semana 1 -->
+<div id="week1" class="semana">
+<h2>Semana 1</h2>
+
+<h3>Atividade 1</h3>
+<p>Transporte rodoviário sustentável</p>
+<textarea readonly>Um trajeto sustentável prioriza fornecedores locais, veículos movidos a biocombustíveis e cargas otimizadas para evitar viagens vazias. Isso reduz a pegada de carbono e torna a logística da escola mais eficiente e responsável.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Sobre o modal aquaviário, é correto afirmar que:</p>
+<textarea readonly>Realizado através de mares, rios, lagos e lagoas.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Sobre os órgãos controladores do transporte marítimo no Brasil:</p>
+<textarea readonly>ANTAQ e Marinha realizam a fiscalização e o controle.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Sobre a cabotagem como solução estratégica:</p>
+<textarea readonly>Menor custo, poluição e transporta maiores volumes.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(1)">Voltar</button>
+<button onclick="nextWeek(1)">Próxima semana</button>
+</div>
+
+<!-- Semana 2 -->
+<div id="week2" class="semana">
+<h2>Semana 2</h2>
+
+<h3>Atividade 1</h3>
+<p>Escolha da transportadora</p>
+<textarea readonly>Para o envio de orégano, recomenda-se o transporte rodoviário LTL (fracionado). Como a carga não ocupa um caminhão inteiro, essa modalidade permite compartilhar o frete com outros produtos, otimizando custos e cumprindo o prazo de entrega.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Para exportação de minérios, qual combinação é mais eficiente?</p>
+<textarea readonly>Ferrovia + marítimo internacional.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual tipo de vagão é mais adequado para líquidos?</p>
+<textarea readonly>Vagões-tanque.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é o tipo de carga mais comum no modal aéreo?</p>
+<textarea readonly>Cargas urgentes.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(2)">Voltar</button>
+<button onclick="nextWeek(2)">Próxima semana</button>
+</div>
+
+<!-- Semana 3 -->
+<div id="week3" class="semana">
+<h2>Semana 3</h2>
+
+<h3>Atividade 1</h3>
+<p>A escolha correta do modal pode influenciar diretamente no:</p>
+<textarea readonly>Custo do transporte.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Comparativo SP para RJ</p>
+<textarea readonly>No cálculo dos custos (frete + seguro + ICMS), o modal Rodoviário (R$ 65.527,20) mostrou-se mais barato que o Rodoaéreo (R$ 73.090,00), atendendo ao prazo de 5 dias e sendo, portanto, a melhor escolha financeira.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual das opções abaixo é um exemplo de custo variável?</p>
+<textarea readonly>Combustível e pedágio.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual taxa adicional cobre risco de roubo?</p>
+<textarea readonly>TDA – Taxa de Dificuldade de Acesso.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(3)">Voltar</button>
+<button onclick="nextWeek(3)">Próxima semana</button>
+</div>
+
+<!-- Semana 4 -->
+<div id="week4" class="semana">
+<h2>Semana 4</h2>
+
+<h3>Atividade 1</h3>
+<p>Avaria de carga</p>
+<textarea readonly>Ao receber uma carga avariada, deve-se verificar o dano imediatamente e registrar fotos. Documentos como a Nota Fiscal, o CT-e e o Manifesto de Avaria são essenciais para provar o ocorrido à seguradora e buscar o ressarcimento.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual deve ser a ação imediata da transportadora em caso de furto?</p>
+<textarea readonly>Acionar a seguradora, fornecendo os documentos solicitados.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual a função da cópia impressa do CT-e (Dacte)?</p>
+<textarea readonly>Documento fiscal que comprova o transporte.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual agência fiscaliza as regras e o frete mínimo rodoviário?</p>
+<textarea readonly>ANTT.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(4)">Voltar</button>
+<button onclick="nextWeek(4)">Próxima semana</button>
+</div>
+
+<!-- Semana 5 -->
+<div id="week5" class="semana">
+<h2>Semana 5</h2>
+
+<h3>Atividade 1</h3>
+<p>Fluxo porta a porta (FOB)</p>
+<textarea readonly>O fluxo envolve a saída de Curitiba via caminhão até o Porto de Santos, desembaraço aduaneiro, embarque em navio, transporte marítimo até Buenos Aires e entrega final. O uso de rastreamento em tempo real e documentação antecipada mitiga riscos de atraso.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Medida para evitar falhas durante a liberação na alfândega:</p>
+<textarea readonly>Enviar a documentação com antecedência.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual norma exige tratamento térmico em paletes de madeira?</p>
+<textarea readonly>NIMF 15.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual será o peso tarifado no cálculo de frete marítimo LCL?</p>
+<textarea readonly>800 kg.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(5)">Voltar</button>
+<button onclick="nextWeek(5)">Próxima semana</button>
+</div>
+
+<!-- Semana 6 -->
+<div id="week6" class="semana">
+<h2>Semana 6</h2>
+
+<h3>Atividade 1</h3>
+<p>Qual Incoterm define que o exportador paga o frete mas o risco passa no momento da entrega ao transportador?</p>
+<textarea readonly>CPT.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Quais elementos influenciam na formação do preço importado?</p>
+<textarea readonly>Taxas e serviços logísticos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Plano de ação contratual</p>
+<textarea readonly>Para contornar greves e atrasos em licenças, o gestor deve identificar portos alternativos, manter comunicação proativa com o cliente e preparar a documentação antecipadamente para minimizar custos extras e multas contratuais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é o principal objetivo do planejamento logístico na exportação?</p>
+<textarea readonly>Cumprir prazos, sem custos extras.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(6)">Voltar</button>
+<button onclick="nextWeek(6)">Próxima semana</button>
+</div>
+
+<!-- Semana 7 -->
+<div id="week7" class="semana">
+<h2>Semana 7</h2>
+
+<h3>Atividade 1</h3>
+<p>A falta de documento na inspeção causa atraso pois:</p>
+<textarea readonly>Prejudica o desembaraço aduaneiro.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Documentação Aérea</p>
+<textarea readonly>Carlos deve conferir a Commercial Invoice, o Air Waybill (AWB) e o Packing List. A falta de conformidade gera multas, custos extras de armazenagem e prejudica a reputação ética da empresa.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Por que o Air Waybill (AWB) é essencial?</p>
+<textarea readonly>Formaliza o contrato de transporte.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Por que o Bill of Lading (BL) é essencial?</p>
+<textarea readonly>Comprova a propriedade da mercadoria.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(7)">Voltar</button>
+</div>
+
+<script>
+let currentWeek = 1;
+function showWeek(n) {
+  document.querySelectorAll('.semana').forEach(w => w.style.display='none');
+  document.getElementById('week'+n).style.display='block';
+  currentWeek = n;
+}
+function nextWeek(n) { if(n<7) showWeek(n+1); }
+function prevWeek(n) { if(n>1) showWeek(n-1); }
+function copyText(btn) {
+  const textarea = btn.previousElementSibling;
+  textarea.select();
+  textarea.setSelectionRange(0, 99999);
+  document.execCommand('copy');
+  alert("Copiado!");
+}
+showWeek(1);
+</script>
+</body>
+</html>

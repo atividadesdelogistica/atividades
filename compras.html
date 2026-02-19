@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compras e Suprimentos</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: auto; }
+h1, h2 { color: #2c3e50; }
+button { margin: 5px; padding: 8px 12px; cursor: pointer; }
+.semana { display: none; }
+textarea { width: 100%; height: 120px; margin-top: 5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Compras e Suprimentos</h1>
+
+<!-- Menu de semanas -->
+<h2>Escolha a Semana</h2>
+<button onclick="showWeek(1)">Semana 1</button>
+<button onclick="showWeek(2)">Semana 2</button>
+<button onclick="showWeek(3)">Semana 3</button>
+<button onclick="showWeek(4)">Semana 4</button>
+<button onclick="showWeek(5)">Semana 5</button>
+<button onclick="showWeek(6)">Semana 6</button>
+<button onclick="showWeek(7)">Semana 7</button>
+
+<!-- Semanas -->
+<div id="week1" class="semana">
+<h2>Semana 1</h2>
+<h3>Atividade 1</h3>
+<p>Qual é o primeiro passo no processo de seleção de fornecedores?</p>
+<textarea readonly>Identificação das necessidades de fornecimento.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual das seguintes informações NÃO é essencial para o cadastro de um fornecedor?</p>
+<textarea readonly>Preferências pessoais do gerente de compras.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Critérios de seleção de fornecedores - Elabore um checklist dos pontos que devem ser observados sobre qualidade e pontualidade no recebimento de mercadorias?</p>
+<textarea readonly>✔ Produtos dentro das especificações solicitadas
+✔ Integridade da embalagem
+✔ Validade adequada (quando aplicável)
+✔ Conformidade com normas e certificações
+✔ Quantidade correta entregue
+✔ Cumprimento do prazo de entrega
+✔ Frequência de atrasos
+✔ Condições de transporte adequadas
+✔ Comunicação prévia em caso de imprevistos
+
+Justificativa: Esses pontos devem ser observados para garantir que os produtos atendam ao padrão de qualidade exigido, evitar prejuízos, desperdícios e retrabalho, manter o estoque organizado, assegurar a satisfação do cliente e garantir que o processo produtivo ou de venda não seja prejudicado por atrasos ou falhas no fornecimento.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual dos seguintes indicadores NÃO é comumente utilizado para avaliar a pontualidade dos fornecedores?</p>
+<textarea readonly>Taxa de devoluções.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(1)">Voltar</button>
+<button onclick="nextWeek(1)">Próxima semana</button>
+</div>
+
+<div id="week2" class="semana">
+<h2>Semana 2</h2>
+<h3>Atividade 1</h3>
+<p>Critérios de seleção de fornecedores - Análise Comparativa de Cotações</p>
+<textarea readonly>* Produto/Serviço: ____________________________________________
+* Quantidade: ________________________________________________
+* Critérios: Preço, Custo total, Prazo de entrega, Condições de pagamento, Qualidade, Frete, Garantia, Certificações e Confiabilidade.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o elemento mais importante a ser incluído em uma RFQ?</p>
+<textarea readonly>Descrição do produto/serviço.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual destes itens é essencial no edital de uma tomada de preços?</p>
+<textarea readonly>Especificações técnicas detalhadas.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é o principal objetivo da licitação?</p>
+<textarea readonly>Garantir competitividade e transparência.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(2)">Voltar</button>
+<button onclick="nextWeek(2)">Próxima semana</button>
+</div>
+
+<div id="week3" class="semana">
+<h2>Semana 3</h2>
+<h3>Atividade 1</h3>
+<p>Contrato de Fornecimento: Preços, Prazos, Condições de Pagamento</p>
+<textarea readonly>* Preços: Definição por produto/volume, descontos, reajustes e sazonalidade.
+* Prazos: Frequência de entregas, horários, prazos máximos e penalidades.
+* Pagamento: Prazos (ex: 30 dias), formas (PIX, boleto), multas e notas fiscais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual é o principal benefício de definir termos claros de pagamento em um contrato de fornecimento?</p>
+<textarea readonly>Garantia de previsibilidade financeira e fluxo de caixa.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é a principal vantagem de incluir cláusulas de penalidade em contratos de fornecimento?</p>
+<textarea readonly>Conformidade contratual e menor risco financeiro.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual, dos itens abaixo, representa um impacto positivo da aplicação de sanções?</p>
+<textarea readonly>Cumprimento das obrigações contratuais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(3)">Voltar</button>
+<button onclick="nextWeek(3)">Próxima semana</button>
+</div>
+
+<div id="week4" class="semana">
+<h2>Semana 4</h2>
+<h3>Atividade 1</h3>
+<p>Qual é um dos principais benefícios de se manter uma parceria estratégica de longo prazo com fornecedores?</p>
+<textarea readonly>Reduzir custos operacionais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Interfaceamento entre sistemas: mapeamento de informações</p>
+<textarea readonly>* Benefícios: Integração de dados em tempo real e redução de erros nos pedidos.
+* Impacto: Melhor controle de estoque e aumento da eficiência no abastecimento.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual é a principal vantagem de usar APIs para integrar sistemas de diferentes fornecedores?</p>
+<textarea readonly>Facilitar a comunicação e a troca de dados de forma segura e estruturada.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual é a vantagem de utilizar indicadores de desempenho (KPIs) na avaliação de fornecedores?</p>
+<textarea readonly>Fornecer uma base objetiva para tomar decisões.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(4)">Voltar</button>
+<button onclick="nextWeek(4)">Próxima semana</button>
+</div>
+
+<div id="week5" class="semana">
+<h2>Semana 5</h2>
+<h3>Atividade 1</h3>
+<p>Qual alternativa abaixo não é uma ferramenta para auditorias de fornecedores?</p>
+<textarea readonly>Relatório do prazo de pagamento.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Auditorias dos fornecedores: conceitos de melhoria contínua</p>
+<textarea readonly>* Benefícios: Eficiência operacional e redução de retrabalho.
+* Motivo: Processos mais rápidos, econômicos e redução de desperdícios.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Entre as alternativas abaixo, qual não é um método de avaliação da melhoria contínua?</p>
+<textarea readonly>Diagnóstico da situação atual.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual das seguintes estratégias é mais eficaz para mitigar riscos relacionados à dependência excessiva de um fornecedor exclusivo?</p>
+<textarea readonly>Diversificar a base de fornecedores.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(5)">Voltar</button>
+<button onclick="nextWeek(5)">Próxima semana</button>
+</div>
+
+<div id="week6" class="semana">
+<h2>Semana 6</h2>
+<h3>Atividade 1</h3>
+<p>Qual delas está relacionada à gestão de estoques e não à Qualidade de fornecedores?</p>
+<textarea readonly>Giro de estoque.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual dos seguintes é um benefício da inovação nos processos de fornecimento?</p>
+<textarea readonly>Redução de custos e otimização dos recursos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qualidade, inovação e sustentabilidade: fornecedores</p>
+<textarea readonly>* Práticas: Uso de embalagens retornáveis e otimização de rotas para reduzir CO2.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual dos seguintes é um dos principais benefícios da implementação de logística reversa?</p>
+<textarea readonly>Redução de custos com novos materiais e menor impacto ambiental.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(6)">Voltar</button>
+<button onclick="nextWeek(6)">Próxima semana</button>
+</div>
+
+<div id="week7" class="semana">
+<h2>Semana 7</h2>
+<h3>Atividade 1</h3>
+<p>Estruturação de processo de compra e contrato de curto prazo</p>
+<textarea readonly>* Benefícios: Flexibilidade e menor compromisso financeiro.
+* Riscos: Instabilidade de fornecimento e preços possivelmente mais altos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 2</h3>
+<p>Qual das seguintes alternativas descreve uma característica do contrato de curto prazo?</p>
+<textarea readonly>Duração limitada, ideal para demandas sazonais.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 3</h3>
+<p>Qual alternativa apresenta características associadas a contratos de médio prazo?</p>
+<textarea readonly>Fornecimento estável com renegociação após 1-3 anos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<h3>Atividade 4</h3>
+<p>Qual alternativa apresenta uma característica associada a contratos de longo prazo?</p>
+<textarea readonly>Fornecimento contínuo garantido por mais de 3 anos.</textarea>
+<button onclick="copyText(this)">Copiar</button>
+
+<button onclick="prevWeek(7)">Voltar</button>
+<button onclick="nextWeek(7)">Próxima semana</button>
+</div>
+
+<script>
+let currentWeek = 1;
+function showWeek(n) {
+  document.querySelectorAll('.semana').forEach(w => w.style.display='none');
+  document.getElementById('week'+n).style.display='block';
+  currentWeek = n;
+}
+function nextWeek(n) {
+  if(n<7) showWeek(n+1);
+}
+function prevWeek(n) {
+  if(n>1) showWeek(n-1);
+}
+function copyText(btn) {
+  const textarea = btn.previousElementSibling;
+  textarea.select();
+  textarea.setSelectionRange(0, 99999);
+  document.execCommand('copy');
+  alert("Copiado!");
+}
+// Inicializa com semana 1 visível
+showWeek(1);
+</script>
+</body>
+</html>

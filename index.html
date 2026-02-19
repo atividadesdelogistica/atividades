@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Estudos de Logística e Comércio</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #2c3e50; }
+        .menu, .navegacao { margin: 15px 0; }
+        .menu button, .navegacao button, .resposta button {
+            margin: 5px; padding: 8px 12px; background-color: #3498db; color: white; border: none; cursor: pointer;
+            border-radius: 4px;
+        }
+        .resposta { margin-left: 20px; margin-bottom: 15px; }
+        .atividade { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<h1>Estudos de Logística e Comércio</h1>
+
+<div id="menuPrincipal" class="menu">
+    <h2>Escolha a matéria:</h2>
+    <button onclick="mostrarMateria('compras')">Compras e Suprimentos</button>
+    <button onclick="mostrarMateria('comex')">Comércio Exterior</button>
+    <button onclick="mostrarMateria('logistica')">Logística Reversa, Qualidade e Meio Ambiente</button>
+    <button onclick="mostrarMateria('automacao')">Automação Logística</button>
+    <button onclick="mostrarMateria('transporte')">Transporte e Distribuição</button>
+    <button onclick="mostrarMateria('projeto')">Projeto Multidisciplinar</button>
+</div>
+
+<!-- Container das matérias -->
+<div id="materiasContainer">
+    <!-- Aqui entra o conteúdo das matérias, inicialmente escondido -->
+</div>
+
+<script>
+// Função para copiar texto da resposta
+function copiarTexto(botao) {
+    const texto = botao.previousElementSibling.innerText;
+    navigator.clipboard.writeText(texto).then(() => {
+        alert("Texto copiado!");
+    });
+}
+
+// Função para mostrar a matéria
+function mostrarMateria(materia) {
+    document.getElementById('menuPrincipal').style.display = 'none';
+    const container = document.getElementById('materiasContainer');
+    container.innerHTML = ''; // Limpa conteúdo anterior
+
+    if (materia === 'compras') {
+        container.innerHTML = `<iframe src="compras.html" style="width:100%;height:600px;border:none;"></iframe>`;
+    } else if (materia === 'comex') {
+        container.innerHTML = `<iframe src="comex.html" style="width:100%;height:600px;border:none;"></iframe>`;
+    } else if (materia === 'logistica') {
+        container.innerHTML = `<iframe src="logistica.html" style="width:100%;height:600px;border:none;"></iframe>`;
+    } else if (materia === 'automacao') {
+        container.innerHTML = `<iframe src="automacao.html" style="width:100%;height:600px;border:none;"></iframe>`;
+    } else if (materia === 'transporte') {
+        container.innerHTML = `<iframe src="transporte.html" style="width:100%;height:600px;border:none;"></iframe>`;
+    } else if (materia === 'projeto') {
+        container.innerHTML = `<iframe src="projeto.html" style="width:100%;height:600px;border:none;"></iframe>`;
+    }
+}
+</script>
+
+</body>
+</html>
